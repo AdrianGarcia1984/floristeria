@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="0" name="Productos Categoría Agradecimientos:" skipped="0" tests="1" time="14.14" timestamp="2025-08-22 06:39:35"><testcase name="Añadir dos productos de la categoría Agradecimientos al carrito de compras y verificar que se muestran correctamente en la opción Carro"/></testsuite>
